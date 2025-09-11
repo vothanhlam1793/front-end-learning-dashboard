@@ -1,13 +1,13 @@
-import React from 'react';
+import React from 'react'
 
-import { PluginSlot } from '@openedx/frontend-plugin-framework';
-import LookingForChallengeWidget from 'widgets/LookingForChallengeWidget';
+import { PluginSlot } from '@openedx/frontend-plugin-framework'
+import LookingForChallengeWidget from 'widgets/LookingForChallengeWidget'
 
 // eslint-disable-next-line arrow-body-style
 export const WidgetSidebarSlot = () => (
   <PluginSlot id="widget_sidebar_slot">
-    <LookingForChallengeWidget />
+    {/* <LookingForChallengeWidget /> */}
   </PluginSlot>
-);
+)
 
-export default WidgetSidebarSlot;
+export default WidgetSidebarSlot
