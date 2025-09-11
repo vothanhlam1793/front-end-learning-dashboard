@@ -40,6 +40,7 @@ export const DashboardLayout = ({ children }) => {
         <Col {...columnConfig.sidebar} className="sidebar-column">
           {!isCollapsed && <h2 className="course-list-title">&nbsp;</h2>}
           {/* <WidgetSidebarSlot /> */}
+          <h2>VERON LAB</h2>
         </Col>
       </Row>
     </Container>
