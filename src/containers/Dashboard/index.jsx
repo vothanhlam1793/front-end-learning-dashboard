@@ -33,8 +33,8 @@ export const Dashboard = () => {
           <LoadingView />
         ) : (
           <DashboardLayout>
-            <h1>Hello World</h1>
-            {/* <CoursesPanel /> */}
+            {/* <h1>Hello World</h1> */}
+            <CoursesPanel />
           </DashboardLayout>
         )}
       </div>
