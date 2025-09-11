@@ -1,23 +1,23 @@
-import React from 'react'
+import React from 'react';
 
-import { reduxHooks } from 'hooks'
-import { RequestKeys } from 'data/constants/requests'
-import EnterpriseDashboardModal from 'containers/EnterpriseDashboardModal'
-import SelectSessionModal from 'containers/SelectSessionModal'
-import CoursesPanel from 'containers/CoursesPanel'
+import { reduxHooks } from 'hooks';
+import { RequestKeys } from 'data/constants/requests';
+import EnterpriseDashboardModal from 'containers/EnterpriseDashboardModal';
+import SelectSessionModal from 'containers/SelectSessionModal';
+// import CoursesPanel from 'containers/CoursesPanel';
 
-import LoadingView from './LoadingView'
-import DashboardLayout from './DashboardLayout'
-import hooks from './hooks'
-import './index.scss'
+import LoadingView from './LoadingView';
+import DashboardLayout from './DashboardLayout';
+import hooks from './hooks';
+import './index.scss';
 
 export const Dashboard = () => {
-  hooks.useInitializeDashboard()
-  const { pageTitle } = hooks.useDashboardMessages()
-  const hasCourses = reduxHooks.useHasCourses()
-  const hasAvailableDashboards = reduxHooks.useHasAvailableDashboards()
-  const initIsPending = reduxHooks.useRequestIsPending(RequestKeys.initialize)
-  const showSelectSessionModal = reduxHooks.useShowSelectSessionModal()
+  hooks.useInitializeDashboard();
+  const { pageTitle } = hooks.useDashboardMessages();
+  const hasCourses = reduxHooks.useHasCourses();
+  const hasAvailableDashboards = reduxHooks.useHasAvailableDashboards();
+  const initIsPending = reduxHooks.useRequestIsPending(RequestKeys.initialize);
+  const showSelectSessionModal = reduxHooks.useShowSelectSessionModal();
 
   return (
     <div id="dashboard-container" className="d-flex flex-column p-2 pt-0">
@@ -39,7 +39,7 @@ export const Dashboard = () => {
         )}
       </div>
     </div>
-  )
-}
+  );
+};
 
-export default Dashboard
+export default Dashboard;
